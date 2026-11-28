@@ -1,0 +1,112 @@
+{
+    "global": {
+        "download": "Letöltés",
+        "blog": "Blog",
+        "support": "Támogatás",
+        "register": "Regisztráció",
+        "login": "Bejelentkezés",
+        "themeToggle": "Toggle color scheme"
+    },
+    "home": {
+        "title": "Gather around the fire",
+        "description": "Campground is a place for you and your friends to hang out, <br></br> chat, and have fun without any hassle!",
+        "download": "Download Campground",
+        "open": "Open Campground"
+    },
+    "languages": {
+        "af-ZA": "Afrikaans",
+        "ar-SA": "Arabic",
+        "ca-ES": "Catalan",
+        "cs-CZ": "Czech",
+        "da-DK": "Danish",
+        "de-DE": "German",
+        "el-GR": "Görög",
+        "fi-FI": "Finn",
+        "fr-FR": "Francia",
+        "en-US": "Angol (US)",
+        "es-ES": "Spanyol",
+        "he-IL": "Héber",
+        "hu-HU": "Magyar",
+        "it-IT": "Italian",
+        "ja-JP": "Japanese",
+        "ko-KR": "Korean",
+        "nl-NL": "Dutch",
+        "no-NO": "Norwegian",
+        "pl-PL": "Polish",
+        "pt-BR": "Portuguese (Brazil)",
+        "pt-PT": "Portuguese (Portugal)",
+        "ro-RO": "Romanian",
+        "ru-RU": "Russian",
+        "sr-SP": "Serbian",
+        "sv-SE": "Swedish",
+        "tr-TR": "Turkish",
+        "uk-UA": "Ukrainian",
+        "vi-VN": "Vietnamese",
+        "zh-CN": "Simplified Chinese (China)",
+        "zh-TW": "Simplified Chinese (Taiwan)"
+    },
+    "client": {
+        "common": {
+            "yes": "Igen",
+            "no": "Nem",
+            "cancel": "Mégse",
+            "retry": "Újra",
+            "abort": "Elvetés",
+            "ok": "OK",
+            "delete": "Törlés",
+            "remove": "Eltávolítás"
+        },
+        "login": {
+            "handle": "Handle",
+            "password": "Jelszó",
+            "signinButton": "Sign in",
+            "resetPassword": "Reset password",
+            "reactivateUserHandle": "Activate handle",
+            "errors": {
+                "connectionFailed": "Login failed due to network connection problems.",
+                "incorrectCredentials": "The handle or password provided is incorrect.",
+                "passwordResetDisabled": "The administrator had disabled password reset functionality. Contact them on %s to ask for a new password.",
+                "handleDisabled": "Your handle was disabled. You can enable it by clicking 'Activate handle' button.",
+                "handleDisabledWithReason": "Your handle was disabled by administrator. Reason: %s",
+                "handleBanned": "Your handle was banned.",
+                "handleBannedWithReason": "Your handle was banned. Reason: %s",
+                "handleTempBannedWithReason": "Your handle was banned till %s. Reason: %s"
+            }
+        },
+        "profileView": {
+            "avatar": "Avatar",
+            "status": "Status"
+        },
+        "settingsView": {
+            "title": "Manage profile",
+            "common": {
+                "title": "Common",
+                "changePassword": "Change password",
+                "changeDName": "Change display name",
+                "removeAvatar": "Remove avatar",
+                "uploadAvatar": "Upload new avatar"
+            },
+            "connections": {
+                "title": "Connections",
+                "description": "Manage social media connections",
+                "add": "Add connection",
+                "label": "Connection label",
+                "content": "Tartalom"
+            }
+        },
+        "presence": {
+            "offline": "Offline",
+            "invisible": "Láthatatlan",
+            "away": "Tétlen",
+            "dnd": "Elfoglalt",
+            "online": "Elérhető"
+        },
+        "activityPresence": {
+            "game": "Ezzel játszik %s",
+            "listening": "Ezt hallgatja %s",
+            "streaming": "Streaming %s",
+            "streamingDesktop": "Megosztja a képernyőjét",
+            "streamingDetailed": "Streaming %s on %s"
+        }
+    }
+}
