@@ -18,7 +18,6 @@
       "~/*": ["src/*"]
     },
 
-    /* Bundler mode */
     "esModuleInterop": true,
     "resolveJsonModule": true,
     "moduleResolution": "bundler",
@@ -28,7 +27,6 @@
     "noEmit": true,
     "composite": true,
 
-    /* Linting */
     "strict": true,
     "noUnusedLocals": true,
     "noUnusedParameters": true,
